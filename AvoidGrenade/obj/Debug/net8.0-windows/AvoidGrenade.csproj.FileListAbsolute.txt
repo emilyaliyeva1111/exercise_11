@@ -1,0 +1,51 @@
+C:\Users\Ulvi\Documents\BMU\BMU(3-cu kurs)\C#(Windows_form)\Tasks\AvoidGrenade\AvoidGrenade\bin\Debug\net8.0-windows\AvoidGrenade.exe
+C:\Users\Ulvi\Documents\BMU\BMU(3-cu kurs)\C#(Windows_form)\Tasks\AvoidGrenade\AvoidGrenade\bin\Debug\net8.0-windows\AvoidGrenade.deps.json
+C:\Users\Ulvi\Documents\BMU\BMU(3-cu kurs)\C#(Windows_form)\Tasks\AvoidGrenade\AvoidGrenade\bin\Debug\net8.0-windows\AvoidGrenade.runtimeconfig.json
+C:\Users\Ulvi\Documents\BMU\BMU(3-cu kurs)\C#(Windows_form)\Tasks\AvoidGrenade\AvoidGrenade\bin\Debug\net8.0-windows\AvoidGrenade.dll
+C:\Users\Ulvi\Documents\BMU\BMU(3-cu kurs)\C#(Windows_form)\Tasks\AvoidGrenade\AvoidGrenade\bin\Debug\net8.0-windows\AvoidGrenade.pdb
+C:\Users\Ulvi\Documents\BMU\BMU(3-cu kurs)\C#(Windows_form)\Tasks\AvoidGrenade\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.Form1.resources
+C:\Users\Ulvi\Documents\BMU\BMU(3-cu kurs)\C#(Windows_form)\Tasks\AvoidGrenade\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.csproj.GenerateResource.cache
+C:\Users\Ulvi\Documents\BMU\BMU(3-cu kurs)\C#(Windows_form)\Tasks\AvoidGrenade\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ulvi\Documents\BMU\BMU(3-cu kurs)\C#(Windows_form)\Tasks\AvoidGrenade\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.AssemblyInfoInputs.cache
+C:\Users\Ulvi\Documents\BMU\BMU(3-cu kurs)\C#(Windows_form)\Tasks\AvoidGrenade\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.AssemblyInfo.cs
+C:\Users\Ulvi\Documents\BMU\BMU(3-cu kurs)\C#(Windows_form)\Tasks\AvoidGrenade\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.csproj.CoreCompileInputs.cache
+C:\Users\Ulvi\Documents\BMU\BMU(3-cu kurs)\C#(Windows_form)\Tasks\AvoidGrenade\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.dll
+C:\Users\Ulvi\Documents\BMU\BMU(3-cu kurs)\C#(Windows_form)\Tasks\AvoidGrenade\AvoidGrenade\obj\Debug\net8.0-windows\refint\AvoidGrenade.dll
+C:\Users\Ulvi\Documents\BMU\BMU(3-cu kurs)\C#(Windows_form)\Tasks\AvoidGrenade\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.pdb
+C:\Users\Ulvi\Documents\BMU\BMU(3-cu kurs)\C#(Windows_form)\Tasks\AvoidGrenade\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.genruntimeconfig.cache
+C:\Users\Ulvi\Documents\BMU\BMU(3-cu kurs)\C#(Windows_form)\Tasks\AvoidGrenade\AvoidGrenade\obj\Debug\net8.0-windows\ref\AvoidGrenade.dll
+C:\Users\Ulvi\Documents\BMU\BMU(3-cu kurs)\C#(Windows_form)\Tasks\AvoidGrenade\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.Properties.Resources.resources
+C:\Users\ELCAN\Downloads\dwd\Avoid-Grenade-main\Avoid-Grenade-main\AvoidGrenade\bin\Debug\net8.0-windows\AvoidGrenade.exe
+C:\Users\ELCAN\Downloads\dwd\Avoid-Grenade-main\Avoid-Grenade-main\AvoidGrenade\bin\Debug\net8.0-windows\AvoidGrenade.deps.json
+C:\Users\ELCAN\Downloads\dwd\Avoid-Grenade-main\Avoid-Grenade-main\AvoidGrenade\bin\Debug\net8.0-windows\AvoidGrenade.runtimeconfig.json
+C:\Users\ELCAN\Downloads\dwd\Avoid-Grenade-main\Avoid-Grenade-main\AvoidGrenade\bin\Debug\net8.0-windows\AvoidGrenade.dll
+C:\Users\ELCAN\Downloads\dwd\Avoid-Grenade-main\Avoid-Grenade-main\AvoidGrenade\bin\Debug\net8.0-windows\AvoidGrenade.pdb
+C:\Users\ELCAN\Downloads\dwd\Avoid-Grenade-main\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.Form1.resources
+C:\Users\ELCAN\Downloads\dwd\Avoid-Grenade-main\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.Properties.Resources.resources
+C:\Users\ELCAN\Downloads\dwd\Avoid-Grenade-main\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.csproj.GenerateResource.cache
+C:\Users\ELCAN\Downloads\dwd\Avoid-Grenade-main\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ELCAN\Downloads\dwd\Avoid-Grenade-main\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.AssemblyInfoInputs.cache
+C:\Users\ELCAN\Downloads\dwd\Avoid-Grenade-main\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.AssemblyInfo.cs
+C:\Users\ELCAN\Downloads\dwd\Avoid-Grenade-main\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.csproj.CoreCompileInputs.cache
+C:\Users\ELCAN\Downloads\dwd\Avoid-Grenade-main\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.dll
+C:\Users\ELCAN\Downloads\dwd\Avoid-Grenade-main\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\refint\AvoidGrenade.dll
+C:\Users\ELCAN\Downloads\dwd\Avoid-Grenade-main\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.pdb
+C:\Users\ELCAN\Downloads\dwd\Avoid-Grenade-main\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.genruntimeconfig.cache
+C:\Users\ELCAN\Downloads\dwd\Avoid-Grenade-main\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\ref\AvoidGrenade.dll
+C:\Users\ELCAN\Downloads\Avoid-Grenade-main\AvoidGrenade\bin\Debug\net8.0-windows\AvoidGrenade.exe
+C:\Users\ELCAN\Downloads\Avoid-Grenade-main\AvoidGrenade\bin\Debug\net8.0-windows\AvoidGrenade.deps.json
+C:\Users\ELCAN\Downloads\Avoid-Grenade-main\AvoidGrenade\bin\Debug\net8.0-windows\AvoidGrenade.runtimeconfig.json
+C:\Users\ELCAN\Downloads\Avoid-Grenade-main\AvoidGrenade\bin\Debug\net8.0-windows\AvoidGrenade.dll
+C:\Users\ELCAN\Downloads\Avoid-Grenade-main\AvoidGrenade\bin\Debug\net8.0-windows\AvoidGrenade.pdb
+C:\Users\ELCAN\Downloads\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.Form1.resources
+C:\Users\ELCAN\Downloads\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.Properties.Resources.resources
+C:\Users\ELCAN\Downloads\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.csproj.GenerateResource.cache
+C:\Users\ELCAN\Downloads\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ELCAN\Downloads\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.AssemblyInfoInputs.cache
+C:\Users\ELCAN\Downloads\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.AssemblyInfo.cs
+C:\Users\ELCAN\Downloads\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.csproj.CoreCompileInputs.cache
+C:\Users\ELCAN\Downloads\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.dll
+C:\Users\ELCAN\Downloads\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\refint\AvoidGrenade.dll
+C:\Users\ELCAN\Downloads\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.pdb
+C:\Users\ELCAN\Downloads\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\AvoidGrenade.genruntimeconfig.cache
+C:\Users\ELCAN\Downloads\Avoid-Grenade-main\AvoidGrenade\obj\Debug\net8.0-windows\ref\AvoidGrenade.dll
